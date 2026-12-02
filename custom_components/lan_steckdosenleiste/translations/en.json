@@ -1,0 +1,50 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "LAN power strip",
+        "description": "Enter the address of the power strip.",
+        "data": {
+          "name": "Name",
+          "host": "IP address / hostname",
+          "port": "Port"
+        }
+      },
+      "reconfigure": {
+        "title": "Change address",
+        "data": {
+          "host": "IP address / hostname",
+          "port": "Port"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Failed to connect to the power strip.",
+      "already_configured": "This power strip is already configured."
+    },
+    "abort": {
+      "already_configured": "This power strip is already configured.",
+      "reconfigure_successful": "Address updated."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Options",
+        "data": {
+          "scan_interval": "Polling interval (seconds)",
+          "enable_climate": "Poll temperature/humidity (DHT11)"
+        }
+      }
+    }
+  },
+  "entity": {
+    "switch": {
+      "outlet": { "name": "Outlet {number}" }
+    },
+    "button": {
+      "all_on": { "name": "All on" },
+      "all_off": { "name": "All off" }
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "LAN-Steckdosenleiste",
+        "description": "Gib die Adresse der Steckdosenleiste ein.",
+        "data": {
+          "name": "Name",
+          "host": "IP-Adresse / Hostname",
+          "port": "Port"
+        }
+      },
+      "reconfigure": {
+        "title": "Adresse ändern",
+        "data": {
+          "host": "IP-Adresse / Hostname",
+          "port": "Port"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Keine Verbindung zur Steckdosenleiste möglich.",
+      "already_configured": "Diese Steckdosenleiste ist bereits eingerichtet."
+    },
+    "abort": {
+      "already_configured": "Diese Steckdosenleiste ist bereits eingerichtet.",
+      "reconfigure_successful": "Adresse wurde geändert."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Optionen",
+        "data": {
+          "scan_interval": "Abfrageintervall (Sekunden)",
+          "enable_climate": "Temperatur/Luftfeuchte (DHT11) abfragen"
+        }
+      }
+    }
+  },
+  "entity": {
+    "switch": {
+      "outlet": { "name": "Steckdose {number}" }
+    },
+    "button": {
+      "all_on": { "name": "Alle ein" },
+      "all_off": { "name": "Alle aus" }
+    }
+  }
+}
