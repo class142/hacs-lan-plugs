@@ -47,7 +47,7 @@ Die Einrichtung erfolgt komplett über die Home-Assistant-Oberfläche – kein Y
 
 1. **Einstellungen → Geräte & Dienste → Integration hinzufügen**
 2. Nach **LAN-Steckdosenleiste** suchen
-3. Name, IP-Adresse (z. B. `10.8.1.6`) und Port (`80`) eingeben
+3. Name, IP-Adresse der Steckdosenleiste und Port (`80`) eingeben
 
 Abfrageintervall und DHT11-Abfrage lassen sich danach über **Konfigurieren** ändern.
 
